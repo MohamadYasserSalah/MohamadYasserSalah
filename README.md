@@ -1,60 +1,72 @@
-# Hi, I'm Mohamad Yasser Salah 👋
+<div align="center">
 
-### Network & Infrastructure Engineer |Satellite Network Engineer | Network Automation | Cybersecurity
+# Mohamad Yasser Salah
 
-I'm a Network Engineer interested in designing, implementing, 
-maintaining, and securing modern network infrastructures.
+### Network & Infrastructure Engineer
+### Network Automation | Cybersecurity | VSAT
 
-My professional interests include network infrastructure, 
-satellite communications (VSAT), network automation, and 
+My professional work includes Designing, Implementing, Maintaining, automating, and securing modern network infrastructure, satellite communications (VSAT), network automation, and 
 cybersecurity.
-
 I'm continuously developing my skills through practical labs, 
 technical projects, and hands-on experimentation.
 
+[LinkedIn](https://www.linkedin.com/in/mohamed-yasser-25282b245) •
+[GitHub](https://github.com/MohamadYasserSalah)
+
+</div>
+
 ---
 
-## 🚀 Areas of Interest
+## 👨‍💻 About Me
 
-- Network Engineering & Infrastructure
-- Cisco Routing & Switching
-- Fortinet Firewall & Network Security
-- VSAT & Satellite Communications
-- Python Network Automation
-- Cybersecurity & Network Monitoring
-- Linux & Network Administration
+I'm a Network Engineer with practical experience in
+network infrastructure and satellite communications.
 
-## 🛠️ Technologies & Tools
+My technical interests include network automation,
+cybersecurity, and modern network technologies.
 
-**Networking**
-- Cisco IOS
-- FortiGate
-- TCP/IP, VLANs, Routing & Switching
-- VPN, NAT, ACLs
+I enjoy solving real-world networking problems,
+building practical labs, and sharing technical knowledge.
 
-**Automation & Programming**
-- Python (Currently Learning)
-- Git & GitHub
-- Network Automation Fundamentals
+---
 
-**Monitoring & Security**
-- Wireshark
-- Nmap
-- iPerf3
-- Network Troubleshooting
+## ⚙️ Technical Skills & Technologies
+
+### Networking & Infrastructure
+
+![Cisco](https://img.shields.io/badge/Cisco-Networking-1BA0D7?style=flat-square)
+![Fortinet](https://img.shields.io/badge/Fortinet-Security-EE3124?style=flat-square)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Networking-blue?style=flat-square)
+![VSAT](https://img.shields.io/badge/VSAT-Satellite-356AC3?style=flat-square)
+
+### Programming & Automation
+
+![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square)
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-Administration-FCC624?style=flat-square)
+
+### Monitoring & Security
+
+![Wireshark](https://img.shields.io/badge/Wireshark-Analysis-1679A7?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-Security-4A6B8A?style=flat-square)
+![iPerf3](https://img.shields.io/badge/iPerf3-Network_Testing-008577?style=flat-square)
+
+---
 
 ## 📚 Currently Learning
 
-- Python for Network Automation
+- Python Network Automation
 - Netmiko and Network APIs
 - Ansible
 - Cybersecurity Automation
-- Git and Version Control
+- Git and GitHub Workflows
 
-## 🔬 Technical Projects
+---
 
-Projects and practical labs will be published here as 
-I continue developing my engineering skills.
+## 🔬 Engineering Projects
+
+*Practical projects and technical labs will be added
+as they are developed and documented. *
 
 - Network Monitoring & Automation
 - Cisco Network Automation
@@ -62,19 +74,41 @@ I continue developing my engineering skills.
 - Network Troubleshooting Toolkit
 - VSAT Network Engineering Labs
 
-## 🎥 Technical Content
-
-I'm also working on educational content covering:
-Networking, Network Automation, and Cybersecurity.
-
-## 🤝 Let's Connect
-
-- GitHub: https://github.com/MohamadYasserSalah
-- LinkedIn: https://www.linkedin.com/in/mohamed-yasser-25282b245/
 ---
 
-⭐ Always learning, building, and improving.
+## 🎥 Technical Knowledge Sharing
 
+Creating educational content about:
+
+- Computer Networking
+- Network Automation
+- Cybersecurity
+- Network Troubleshooting
+
+YouTube channel coming soon.
+
+---
+
+<div align="center">
+
+### Always Learning. Always Building.
+
+</div>
+
+<!--
+**MohamadYasserSalah/MohamadYasserSalah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
 <!--
 **MohamadYasserSalah/MohamadYasserSalah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
